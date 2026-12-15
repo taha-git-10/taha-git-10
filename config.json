@@ -1,0 +1,94 @@
+{
+  "github": { "username": "taha-git-10", "profileUrl": "https://github.com/taha-git-10" },
+  "name": "TAHA",
+  "role": [
+    "🎓 BSCS Student @ Indus University",
+    "☕ Java | OOP | MySQL | Swing",
+    "💻 Building desktop applications & real-world projects",
+    "🌱 Learning Software Engineering"
+  ],
+  "location": "📍 Karachi, Pakistan",
+  "photo": {
+    "path": "profile/photo.jpg",
+    "crop": null,
+    "threshold": 34
+  },
+  "about": { "order": ["nexus-gaming", "karachi-loop", "supermarket", "vehicle-rental"] },
+  "projects": [
+    {
+      "id": "nexus-gaming",
+      "title": "Nexus Gaming: AI Gaming Assistant & Platform",
+      "name": "Nexus-Gaming",
+      "repo": "https://github.com/taha-git-10/Nexus-Gaming",
+      "aboutUrl": "https://github.com/Taha-git-05/Nexus-gaming",
+      "tech": ["HTML", "CSS", "AI models", "Qoder"],
+      "language": "HTML",
+      "tags": ["HTML", "CSS", "AI models", "Qoder"],
+      "description": "Led a team to prototype an AI gaming assistant that handles bilingual queries in Urdu and English, with a dark-themed web interface (game discovery grids, user dashboards, authentication forms). Demoed at the Alibaba Cloud AI Hackathon Pakistan 2026, Karachi Regional Round, at NASTP Karachi.",
+      "date": null
+    },
+    {
+      "id": "karachi-loop",
+      "title": "Karachi Loop",
+      "name": "karachi-loop",
+      "repo": "https://github.com/taha-git-10/karachi-loop",
+      "aboutUrl": "https://github.com/Taha-git-05/karachi-loop",
+      "tech": ["Tone.js", "JavaScript"],
+      "language": "JavaScript",
+      "tags": ["Tone.js", "JavaScript", "Hackathon demo"],
+      "description": "A single-file pad sequencer and microphone loop recorder, shown as a live demo at the DevFest Karachi 2026 hackathon.",
+      "date": null
+    },
+    {
+      "id": "vehicle-rental",
+      "title": "Vehicle Rental System",
+      "name": "vehicle-rental-system",
+      "repo": "https://github.com/taha-git-10/vehicle-rental-system",
+      "aboutUrl": "https://github.com/Taha-git-05/vehicle-rental-system",
+      "tech": ["Java", "OOP"],
+      "language": "Java",
+      "tags": ["Java", "OOP", "Desktop app"],
+      "description": "A Java desktop application to automate renting and managing vehicles for customers and administrators, built with OOP concepts: classes, objects, inheritance, encapsulation, polymorphism, and abstraction.",
+      "date": null
+    },
+    {
+      "id": "supermarket",
+      "title": "Supermarket Management System",
+      "name": "supermarket-management-system",
+      "repo": "https://github.com/taha-git-10/supermarket-management-system",
+      "aboutUrl": "https://github.com/Taha-git-05/supermarket-management-system",
+      "tech": ["C++"],
+      "language": "C++",
+      "tags": ["C++", "Console app", "Authentication"],
+      "description": "A console-based app simulating supermarket operations (products, employees, customers, billing) with a menu-driven interface and separate admin and customer roles using authentication.",
+      "date": null
+    }
+  ],
+  "stack": [
+    { "name": "C++", "slugs": ["cplusplus"], "fallback": "code", "from": "Supermarket Management System" },
+    { "name": "Java", "slugs": ["java", "openjdk"], "fallback": "java", "from": "Vehicle Rental System" },
+    { "name": "JavaScript", "slugs": ["javascript"], "fallback": "code", "from": "Karachi Loop" },
+    { "name": "HTML", "slugs": ["html5", "html"], "fallback": "code", "from": "Nexus Gaming" },
+    { "name": "CSS", "slugs": ["css", "css3"], "fallback": "code", "from": "Nexus Gaming" },
+    { "name": "Tone.js", "slugs": ["tonejs"], "fallback": "wave", "from": "Karachi Loop" },
+    { "name": "Qoder", "slugs": ["qoder"], "fallback": "qoder", "from": "Nexus Gaming" },
+    { "name": "Object-Oriented Programming", "slugs": [], "fallback": "oop", "from": "Vehicle Rental System" }
+  ],
+  "links": [
+    { "id": "instagram", "label": "Instagram", "handle": "@tahaxprivv", "url": "https://www.instagram.com/tahaxprivv", "slugs": ["instagram"], "fallback": "instagram" },
+    { "id": "github", "label": "GitHub", "handle": "@taha-git-10", "url": "https://github.com/taha-git-10", "slugs": ["github"], "fallback": "github" },
+    { "id": "linkedin", "label": "LinkedIn", "handle": "in/taha-imran-1411b5285", "url": "https://www.linkedin.com/in/taha-imran-1411b5285", "slugs": ["linkedin"], "fallback": "linkedin" },
+    { "id": "email", "label": "Email", "handle": "taha94309@gmail.com", "url": "mailto:taha94309@gmail.com", "slugs": [], "fallback": "mail" }
+  ],
+  "footer": { "command": "git push origin main", "done": "Everything up-to-date" },
+  "theme": {
+    "light": {
+      "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "sub": "#7A5E5A",
+      "levels": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "sub": "#A98F8B",
+      "levels": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
