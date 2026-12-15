@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg"><img src="profile/cards/projects-heading-light.svg" alt="Projects" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="projects-heading-dark.svg"><img src="projects-heading-light.svg" alt="Projects" width="100%"></picture>
 </p>
 
 <p align="center">
